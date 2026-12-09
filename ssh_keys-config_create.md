@@ -45,3 +45,20 @@ Host K23-1
     PubkeyAuthentication no
     PreferredAuthentications password
 ```
+
+> [!WARNING]
+> Не забыть добавить ключ в сервис, к которому хотим подключаться
+
+### 3. Проверить подключение
+
+Проверить подключение без запроса терминала:
+
+```
+ssh -T git@github.com
+```
+
+С запросом терминала:
+
+```
+ssh HostName
+```
